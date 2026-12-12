@@ -24,7 +24,7 @@ inputs:
     description: if source is remot, share the repository ref
     default: 'main'
 runs:
-  using: 'node12'
+  using: 'node24'
   main: 'dist/index.js'
 branding:
   icon: 'users'
